@@ -1,0 +1,282 @@
+<!-- Twister | Privacy Policy -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Privacy Policy | Twister Solar Living</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#bac8dc",
+                    "background": "#f8f9fa",
+                    "tertiary-container": "#281804",
+                    "surface-variant": "#e1e3e4",
+                    "on-surface-variant": "#44474c",
+                    "on-background": "#191c1d",
+                    "outline": "#74777d",
+                    "inverse-primary": "#bac8dc",
+                    "surface-container-high": "#e7e8e9",
+                    "on-primary-fixed-variant": "#3a4859",
+                    "inverse-on-surface": "#f0f1f2",
+                    "on-secondary-fixed": "#101b30",
+                    "secondary-fixed": "#d7e2ff",
+                    "on-primary-fixed": "#0f1c2c",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#feddba",
+                    "primary-fixed": "#d6e4f9",
+                    "error-container": "#ffdad6",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#2e3132",
+                    "outline-variant": "#c4c6cc",
+                    "on-error-container": "#93000a",
+                    "tertiary": "#000000",
+                    "surface-container-highest": "#e1e3e4",
+                    "secondary-fixed-dim": "#bbc6e2",
+                    "on-secondary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "primary": "#000000",
+                    "on-error": "#ffffff",
+                    "surface": "#f8f9fa",
+                    "on-tertiary-fixed-variant": "#584329",
+                    "secondary-container": "#d7e2ff",
+                    "surface-container": "#edeeef",
+                    "surface-dim": "#d9dadb",
+                    "secondary": "#545e76",
+                    "on-surface": "#191c1d",
+                    "tertiary-fixed-dim": "#e0c1a0",
+                    "primary-container": "#0f1c2c",
+                    "on-secondary-container": "#5a647c",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed-variant": "#3c475d",
+                    "on-primary-container": "#778598",
+                    "surface-tint": "#525f71",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-bright": "#f8f9fa",
+                    "on-tertiary-fixed": "#281804",
+                    "on-tertiary-container": "#9a7f61"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-shift { background-color: rgba(243, 244, 245, 0.5); }
+    </style>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const sections = ['collection', 'usage', 'rights', 'cookies'];
+        const navLinks = document.querySelectorAll('aside nav a');
+        
+        const observerOptions = {
+            root: null,
+            rootMargin: '-20% 0px -70% 0px',
+            threshold: 0
+        };
+        
+        const observerCallback = (entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    navLinks.forEach(link => {
+                        link.classList.remove('font-bold', 'text-primary', 'border-l-2', 'border-primary');
+                        link.classList.add('font-medium', 'text-on-secondary-container', 'border-l-2', 'border-transparent');
+                    });
+                    const activeLink = document.querySelector(`aside nav a[href="#${entry.target.id}"]`);
+                    if (activeLink) {
+                        activeLink.classList.remove('font-medium', 'text-on-secondary-container', 'border-transparent');
+                        activeLink.classList.add('font-bold', 'text-primary', 'border-l-2', 'border-primary');
+                    }
+                }
+            });
+        };
+        
+        const observer = new IntersectionObserver(observerCallback, observerOptions);
+        sections.forEach(id => {
+            const element = document.getElementById(id);
+            if (element) observer.observe(element);
+        });
+    });
+</script>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopNavBar Shell -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 dark:bg-slate-900/70 backdrop-blur-3xl shadow-[0_20px_40px_rgba(25,28,29,0.06)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<div class="text-2xl font-bold tracking-tighter text-slate-900 dark:text-white font-headline">Twister</div>
+<div class="hidden md:flex items-center space-x-8 font-headline font-semibold tracking-tight">
+<a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors" href="index.html">Home</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors" href="catalogue.html">Catalogue</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors" href="contact.html">Contact</a>
+</div>
+<button onclick="location.href='contact.html'" class="bg-primary text-on-primary px-6 py-2.5 rounded-md font-headline font-bold text-sm tracking-tight transition-all duration-300 ease-in-out hover:-translate-y-0.5 shadow-lg">
+                Inquire Now
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-24">
+<!-- Hero Section -->
+<header class="max-w-7xl mx-auto px-8 mb-20">
+<div class="inline-block px-3 py-1 mb-6 rounded-full bg-surface-container-high text-on-surface-variant font-label text-[0.75rem] font-medium tracking-[0.1em] uppercase">
+                Legal Documentation
+            </div>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold tracking-[-0.04em] text-on-surface mb-8 max-w-4xl">
+                Privacy Policy for <span class="bg-clip-text text-transparent bg-gradient-to-r from-primary to-primary-container">Modern Solar Living.</span>
+</h1>
+<p class="font-body text-lg text-on-secondary-container leading-relaxed max-w-2xl">
+                At Twister, we believe transparency is the foundation of trust. This policy outlines how we protect your family's data as you transition to a sustainable, solar-powered future.
+            </p>
+</header>
+<!-- Content Canvas -->
+<section class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-16">
+<!-- Sticky Navigation Overlay -->
+<aside class="hidden lg:block lg:col-span-3 sticky top-32 h-fit">
+<nav class="space-y-4">
+<p class="font-label text-[0.75rem] font-bold text-on-surface-variant tracking-[0.1em] mb-6 uppercase">Sections</p>
+<a class="block text-sm font-headline font-bold text-primary border-l-2 border-primary pl-4" href="#collection">Data Collection</a>
+<a class="block text-sm font-headline font-medium text-on-secondary-container hover:text-primary transition-colors border-l-2 border-transparent pl-4" href="#usage">Family Safety</a>
+<a class="block text-sm font-headline font-medium text-on-secondary-container hover:text-primary transition-colors border-l-2 border-transparent pl-4" href="#rights">Your Control</a>
+<a class="block text-sm font-headline font-medium text-on-secondary-container hover:text-primary transition-colors border-l-2 border-transparent pl-4" href="#cookies">Digital Footprint</a>
+</nav>
+</aside>
+<!-- Main Editorial Content -->
+<article class="lg:col-span-8 lg:col-start-5 space-y-24">
+<!-- Section 1 -->
+<div class="scroll-mt-32" id="collection">
+<h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface mb-10">Data Collection &amp; Precision</h2>
+<div class="prose prose-slate max-w-none text-on-secondary-container font-body leading-[1.6]">
+<p class="mb-6">
+                            We collect information to optimize your home's energy efficiency. This includes technical specifications of your residence, historical energy usage patterns, and geographic coordinates to simulate solar performance with architectural precision.
+                        </p>
+<ul class="space-y-4 list-none p-0">
+<li class="flex items-start gap-4 p-6 rounded-xl bg-surface-container-lowest">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">home_pin</span>
+<div>
+<strong class="block text-on-surface font-headline mb-1">Property Metrics</strong>
+                                    Roof dimensions, shading factors from nearby foliage, and structural orientation.
+                                </div>
+</li>
+<li class="flex items-start gap-4 p-6 rounded-xl bg-surface-container-lowest">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">family_restroom</span>
+<div>
+<strong class="block text-on-surface font-headline mb-1">Family Identity</strong>
+                                    Contact information provided during inquiry to ensure secure communication.
+                                </div>
+</li>
+</ul>
+</div>
+</div>
+<!-- Section 2: Asymmetric Layout Break -->
+<div class="scroll-mt-32 p-10 rounded-2xl bg-primary-container text-on-primary" id="usage">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="font-headline text-3xl font-bold tracking-tight mb-6">Family Safety First</h2>
+<p class="font-body opacity-80 leading-relaxed mb-6">
+                                We treat your home's data as a private sanctuary. Our systems utilize military-grade encryption to ensure that your energy habits and structural data never fall into the wrong hands.
+                            </p>
+<div class="flex items-center gap-2 font-headline font-bold text-sm tracking-tight">
+<span class="material-symbols-outlined">verified_user</span>
+                                AES-256 Bit Encryption Standards
+                            </div>
+</div>
+<div class="relative h-64 rounded-xl overflow-hidden shadow-2xl">
+<img alt="modern minimal smart home interior at night with subtle blue ambient lighting and glass panels" class="w-full h-full object-cover" data-alt="modern minimal smart home interior at night with subtle blue ambient lighting and glass panels reflecting a high-tech security atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQXvD2qaxs5kHyrZFRA_oODyZTxeAZRg04K8VMH2Zh4TfJj6sjAYM7pB7sHu8xRyciEMS8s1k3d7hnBDi2y8Zcje6-aKpdBRKTvvKdqPgx_wHnAzmqZoZxoeYqsNjbklqQsjHOPAImPBxGTTniIlxia7wkYk-Cz2NIy7p8zU2zyt0ymy4W32I8AHWLq9EAqtXm0cLORsrubXFhsR7LjYYqzTHmyJFzrMxuKjVH7Tf_JgnI4hudBiRouiQ0CxVKQGvNIONzxDrG2KU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container/80 to-transparent"></div>
+</div>
+</div>
+</div>
+<!-- Section 3 -->
+<div class="scroll-mt-32" id="rights">
+<h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface mb-10">Absolute Parental Control</h2>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="p-8 bg-surface-container-low rounded-xl">
+<h3 class="font-headline text-xl font-bold mb-4">Right to Erase</h3>
+<p class="text-sm text-on-secondary-container leading-relaxed">
+                                At any moment, you can request the permanent deletion of your property profile. We believe you should own your home's digital twin as much as you own the bricks and mortar.
+                            </p>
+</div>
+<div class="p-8 bg-surface-container-low rounded-xl">
+<h3 class="font-headline text-xl font-bold mb-4">Data Portability</h3>
+<p class="text-sm text-on-secondary-container leading-relaxed">
+                                Access your solar efficiency reports in a machine-readable format to share with future homeowners or maintenance teams of your choosing.
+                            </p>
+</div>
+</div>
+</div>
+<!-- Section 4 -->
+<div class="scroll-mt-32 border-t border-outline-variant/20 pt-16" id="cookies">
+<h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface mb-6">The Digital Footprint</h2>
+<p class="text-on-secondary-container leading-relaxed mb-8">
+                        We use minimal tracking technologies to understand how users interact with our solar simulators. Our cookies do not track you across the web—they only help us improve the Twister experience for your family.
+                    </p>
+<div class="bg-surface-container-lowest p-6 rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">cookie</span>
+</div>
+<div>
+<p class="font-headline font-bold text-on-surface">Cookie Preferences</p>
+<p class="text-xs text-on-surface-variant">Update your tracking settings at any time.</p>
+</div>
+</div>
+<button onclick="alert('Cookie preferences would open here')" class="px-5 py-2 border border-outline-variant/40 rounded-md font-headline font-bold text-xs hover:bg-surface-container-high transition-colors">
+                            Manage Settings
+                        </button>
+</div>
+</div>
+</article>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full py-16 px-8 mt-auto bg-slate-50 dark:bg-slate-950 no-border bg-slate-100 dark:bg-slate-900">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-7xl mx-auto items-start">
+<div class="space-y-6">
+<div class="text-xl font-bold tracking-tighter text-slate-900 dark:text-white font-headline">Twister</div>
+<p class="text-slate-500 dark:text-slate-400 font-['Inter'] text-sm leading-relaxed max-w-xs">
+                    Pioneering the midnight luminous aesthetic for high-efficiency solar living and architectural excellence.
+                </p>
+</div>
+<div class="space-y-4">
+<p class="font-headline font-bold text-slate-900 dark:text-white text-sm uppercase tracking-widest">Navigation</p>
+<div class="flex flex-col gap-3 font-['Inter'] text-sm">
+<a class="text-slate-500 dark:text-slate-400 hover:underline" href="privacy-policy.html">Privacy Policy</a>
+<a class="text-slate-500 dark:text-slate-400 hover:underline" href="contact.html">Office Locations</a>
+</div>
+</div>
+<div class="space-y-4">
+<p class="font-headline font-bold text-slate-900 dark:text-white text-sm uppercase tracking-widest">Connect</p>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-white dark:bg-slate-800 flex items-center justify-center shadow-sm opacity-80 hover:opacity-100 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-sm">mail</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-white dark:bg-slate-800 flex items-center justify-center shadow-sm opacity-80 hover:opacity-100 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-sm">share</span>
+</div>
+</div>
+<p class="text-slate-500 dark:text-slate-400 font-['Inter'] text-xs leading-relaxed mt-4">
+                    © 2024 Twister Solar Living. All rights reserved.
+                </p>
+</div>
+</div>
+</footer>
+</body></html>
